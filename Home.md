@@ -1,6 +1,6 @@
 ## Welcome to the feed wiki!
 
-Techs in the plate
+Tech Stack
 
 1. [ExpressJs](https://expressjs.com/en/starter/installing.html) - a NodeJs framework
 2. [ReactJs](https://reactjs.org/docs/getting-started.html) - ReactJs is a component based JavaScript library for building user interfaces 
